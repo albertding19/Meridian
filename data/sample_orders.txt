@@ -1,0 +1,18 @@
+# Build a little book and sweep it.
+ADD 1 AAPL SELL LIMIT GTC 101.00 50
+ADD 2 AAPL SELL LIMIT GTC 101.00 30
+ADD 3 AAPL SELL LIMIT GTC 101.50 100
+ADD 4 AAPL BUY  LIMIT GTC 100.00 40
+ADD 5 AAPL BUY  LIMIT GTC  99.50 60
+
+# Aggressive buy sweeps the ask.
+ADD 10 AAPL BUY LIMIT GTC 101.50 120
+
+# Cancel a resting bid that should still be there.
+CANCEL 5
+
+# IOC that partially fills then does NOT rest.
+ADD 11 AAPL SELL LIMIT IOC 100.00 500
+
+# Market order that walks the book on the bid side.
+ADD 12 AAPL SELL MARKET GTC 0.0 9999

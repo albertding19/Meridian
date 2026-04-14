@@ -1,0 +1,4 @@
+# Aggressor: sweep the ask, then IOC, then a market sell
+ADD 10 AAPL BUY  LIMIT GTC 101.50 120
+ADD 11 AAPL SELL LIMIT IOC 100.00 500
+ADD 12 AAPL SELL MARKET GTC 0.0 9999

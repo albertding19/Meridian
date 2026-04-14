@@ -1,0 +1,15 @@
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_pricing.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_backtest.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_execution.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_price.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_bt.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_execute.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_server.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_client.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/meridian_sample.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/test_pricing.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/test_backtest.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/test_execution.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/test.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/edit_cache.dir
+/Users/albertding/Desktop/Projects/Meridian/build/CMakeFiles/rebuild_cache.dir

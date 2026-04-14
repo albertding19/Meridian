@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/meridian_bt.dir/apps/backtest.cpp.o -o meridian_backtest  libmeridian_backtest.a libmeridian_pricing.a

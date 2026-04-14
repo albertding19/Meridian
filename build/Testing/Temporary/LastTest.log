@@ -1,0 +1,107 @@
+Start testing: Apr 11 23:53 AEST
+----------------------------------------------------------
+1/3 Testing: pricing
+1/3 Test: pricing
+Command: "/Users/albertding/Desktop/Projects/Meridian/build/test_pricing"
+Directory: /Users/albertding/Desktop/Projects/Meridian/build
+"pricing" start time: Apr 11 23:53 AEST
+Output:
+----------------------------------------------------------
+test_pricing
+  ok   put-call parity: 2.896925 (tol 0.000000)
+  ok   binomial European -> BS: 11.122553 (tol 0.050000)
+  ok   American call (no div) == BS: 12.333527 (tol 0.050000)
+  ok   monte carlo price: 11.140998 (tol 0.167035)
+  ok   implied vol round trip: 0.250000 (tol 0.000001)
+PASS: 0 failures
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"pricing" end time: Apr 11 23:53 AEST
+"pricing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: backtest
+2/3 Test: backtest
+Command: "/Users/albertding/Desktop/Projects/Meridian/build/test_backtest"
+Directory: /Users/albertding/Desktop/Projects/Meridian/build
+"backtest" start time: Apr 11 23:53 AEST
+Output:
+----------------------------------------------------------
+test_backtest
+  ok   cash after buy
+  ok   qty after buy
+  ok   cash after partial sell
+  ok   realized pnl
+  ok   flat total return
+  ok   flat drawdown
+  ok   drawdown 25%
+  ok   equity curve length
+  ok   two fills
+  ok   flat at end
+PASS: 0 failures
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"backtest" end time: Apr 11 23:53 AEST
+"backtest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: execution
+3/3 Test: execution
+Command: "/Users/albertding/Desktop/Projects/Meridian/build/test_execution"
+Directory: /Users/albertding/Desktop/Projects/Meridian/build
+"execution" start time: Apr 11 23:53 AEST
+Output:
+----------------------------------------------------------
+test_execution
+  ok   parse integer
+  ok   parse decimal
+  ok   parse negative smallest
+  ok   parse 6 decimals
+  ok   reject non-numeric
+  ok   reject empty
+  ok   format trim zeros
+  ok   format keeps one dp
+  ok   format tiny negative
+  ok   best bid
+  ok   two bid levels
+  ok   two fills on sweep
+  ok   first fill against oldest
+  ok   first fill qty
+  ok   second fill against next
+  ok   second fill qty
+  ok   cancel first
+  ok   cancel missing returns false
+  ok   skips cancelled order
+  ok   IOC trade
+  ok   IOC not resting
+  ok   maker still present
+  ok   STP: buy crosses same account
+  ok   STP: buy from other account OK
+  ok   STP: non-crossing limit OK
+  ok   STP: market hits any same-account resting
+  ok   risk: small passes
+  ok   risk: big rejected
+  ok   first order fits
+  ok   second order fits
+  ok   third rejected
+  ok   after cancel fits again
+  ok   journal open
+  ok   journal replay ok
+  ok   replay best ask
+  ok   replay best bid after cancel
+  ok   replay order count
+  ok   SPSC sum matches
+PASS: 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"execution" end time: Apr 11 23:53 AEST
+"execution" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 11 23:53 AEST

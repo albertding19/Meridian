@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmeridian_pricing.a CMakeFiles/meridian_pricing.dir/src/pricing/black_scholes.cpp.o CMakeFiles/meridian_pricing.dir/src/pricing/binomial.cpp.o CMakeFiles/meridian_pricing.dir/src/pricing/monte_carlo.cpp.o
+/usr/bin/ranlib libmeridian_pricing.a

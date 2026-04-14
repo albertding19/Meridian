@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmeridian_backtest.a CMakeFiles/meridian_backtest.dir/src/backtest/engine.cpp.o CMakeFiles/meridian_backtest.dir/src/backtest/portfolio.cpp.o CMakeFiles/meridian_backtest.dir/src/backtest/metrics.cpp.o
+/usr/bin/ranlib libmeridian_backtest.a
